@@ -24,12 +24,14 @@ When the user enables OOPS+ in the OOPs web interface, OOPs stores the submitted
 OOPS!+ has been accepted as a demo at ISWC 2026. While the proceedings are created, please refer to this software through the following citation
 
 ```
-@inproceedings{GasparSantiago2026OOPS, 
-author = {Gaspar-Santiago, Carlos and Poveda-Villalón, María and Garijo, Daniel}, 
-title = {OOPS!+: Improving Ontology Pitfall Detection with Large Language Models}, 
-booktitle = {International Semantic Web Conference (ISWC 2026)}, 
-year = {2026}, 
-note = {Demo paper} }
+@inproceedings{GasparSantiago2026OOPS,
+	title        = {{OOPS!+}: Improving Ontology Pitfall Detection with Large Language Models},
+	author       = {Gaspar-Santiago, Carlos and Poveda-Villal{\'o}n, Mar{\'\i}a and Garijo, Daniel},
+	year         = {2026},
+	booktitle    = {International Semantic Web Conference (ISWC 2026)},
+	note         = {Demo paper},
+	url          = {https://ceur-ws.org/Vol-4348/paper83.pdf}
+}
 ```
 
 ## Architecture
